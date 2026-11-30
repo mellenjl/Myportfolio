@@ -1,0 +1,83 @@
+
+/* Overall page */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background-color: #222222;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+/* Sidebar heading */
+.sidebar h2 {
+    color: white;
+    font-size: 24px;
+}
+
+/* Navigation list */
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 25px 0;
+}
+
+/* Navigation links */
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.sidebar a:hover {
+    color: #c9a7e8;
+}
+
+/* Main content */
+.main-content {
+    margin-left: 230px;
+    padding: 35px;
+}
+/* Menu button */
+.menu-toggle {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1000;
+    background-color: #222222;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Make room for menu button */
+.sidebar {
+    padding-top: 65px;
+    transition: transform 0.3s ease;
+}
+
+/* Hide sidebar */
+body.sidebar-closed .sidebar {
+    transform: translateX(-100%);
+}
+
+/* Move content when sidebar closes */
+.main-content {
+    transition: margin-left 0.3s ease;
+}
+
+body.sidebar-closed .main-content {
+    margin-left: 0;
+}
