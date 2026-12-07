@@ -3,19 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Untitled-1.css">
     <title>Projects</title>
 </head>
 <body>
-    <h1>My Projects</h1>
-    <p>Here are some of the projects I've worked on:</p>
+    <header class="hero-banner">
+    <h1>My Photography Projects</h1>
+    <p>A collection of moments, memories, and stories that I've captured throughout my journey.</p>
 
+</header>
     <h2>Marching Royal Dukes</h2>
-    <p>Description of the Marching Royal Dukes project...</p>
+    <p>I have been with the Marching Royal Dukes for a couple years now, capturing their performances and behind-the-scenes moments as I completed my college degree.</p>
 
-    <h2>Another project</h2>
-    <p>Description of the another project...</p>
+<!-- Marching Royal Dukes Photo Carousel -->
+<div class="carousel">
+    <button class="prev" onclick="changePhoto(-1)">&#10094;</button>
 
-    <h2>Couple photos</h2>
-    <p>Description of the couple photos project...</p>
+    <img id="carousel-image" src="photo1.jpg" alt="Marching Royal Dukes photography">
+
+    <button class="next" onclick="changePhoto(1)">&#10095;</button>
+</div>
+
+    <h2>Gallery</h2>
+    <p>Capturing the moments that make life special. Having people choose me to share those moments are a privilege. I love show the light that people can bring to the world, and this is how I do that. </p>
+<!--Gallery carousel -->
+<div class="carousel">
+    <button class="prev" onclick="changePhoto(-1)">&#10094;</button>
+
+    <img id="carousel-image" src="photo1.jpg" alt="Gallery photography">
+
+    <button class="next" onclick="changePhoto(1)">&#10095;</button>
+</div>
+    <h2>Couple Photos</h2>
+    <p>Capturing the love and joy between two people. These moments are precious and deserve to be preserved for years to come.</p>
+   <!-- Couple Photos Carousel -->
+<div class="carousel">
+    <button class="prev" onclick="changePhoto(-1)">&#10094;</button>
+
+    <img id="carousel-image" src="photo1.jpg" alt="Couple Photos photography">
+
+    <button class="next" onclick="changePhoto(1)">&#10095;</button>
+</div>
 </body>
 </html>
