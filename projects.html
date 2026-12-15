@@ -19,6 +19,7 @@
 <div class="carousel" id="mrd-carousel">
     <button class="prev" onclick="changePhoto('mrd', -1)">&#10094;</button>
 
+    
     <img src="chrisdrummajor.jpg" alt="Drum major focused on the football game to make the next call on stand tunes.">
     <img src="dukettes.jpg" alt="James Madison University dancer posing after ending her dance.">
     <img src="jmutuba.jpg" alt="James Madison University tuba player holding tuba up while waiting for the band's turn to walk.">
@@ -31,14 +32,15 @@
     <img src="standingtrombone.jpg" alt="James Madison University trombone player standing up next to the a gate while playing a song in front of fans.">
     <img src="symbolsgirl.jpg" alt="James Madison University symbols player standing while playing one of the band's songs.">
 
-    <button class="next" onclick="changePhoto('mrd', 1)">&#10095;</button>
+   <button class="next" onclick="changePhoto('mrd', 1)">&#10095;</button>
 </div>
 
     <h2>Gallery</h2>
     <p>Capturing the moments that make life special. Having people choose me to share those moments are a privilege. I love show the light that people can bring to the world, and this is how I do that. </p>
 <!--Gallery carousel -->
+
 <div class="carousel" id="gallery-carousel">
-    <button class="prev" onclick="changePhoto(-1)">&#10094;</button>
+    <button class="prev" onclick="changePhoto('gallery', -1)">&#10094;</button>
 
     <img src="violin.jpg" alt="A violin being help next to the players leg after finishing playing her song.">
     <img src="talkingwithfans.jpg" alt="A band member, smiling while talking with his fans during the concerts intermission.">
@@ -58,12 +60,14 @@
     <img src="cdsandvinyals.jpg" alt="The cds and vinyals that are for sale waiting to be picked up and taken to a new home">
     <img src="bondingwithbandmates.jpg" alt="One of the band members standing and laughing with the other bandmates to learn more about each other.">
 
-    <button class="next" onclick="changePhoto(1)">&#10095;</button>
+     <button class="next" onclick="changePhoto('gallery', 1)">&#10095;</button>
 </div>
+
+<script>
 const photos = {
     mrd: [
         "chrisdrummajor.jpg",
-        "duketters.jpg",
+        "dukettes.jpg",
         "jmutuba.jpg",
         "landryburns.jpg",
         "marching-band.jpg",
@@ -78,7 +82,7 @@ const photos = {
     gallery: [
         "violin.jpg",
         "talkingwithfans.jpg",
-        "taking a break.jpg",
+        "takingabreak.jpg",
         "sellingmerch.jpg",
         "playingthefiddle.jpg",
         "playingbanjo.jpg",
@@ -115,6 +119,9 @@ function changePhoto(section, direction) {
     document.getElementById(section + "-image").src =
         photos[section][currentPhoto[section]];
 }
+</script>
+</body>
+</html>
 
 </body>
 </html>
