@@ -4,9 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <link rel="stylesheet" href="Untitled-1.css">
-
     <title>Projects</title>
 </head>
 
@@ -17,62 +15,53 @@
         <p>A collection of moments, memories, and stories that I've captured throughout my journey.</p>
     </header>
 
-    <h2>Marching Royal Dukes</h2>
+    <main>
 
-    <p>
-        I have been with the Marching Royal Dukes for a couple years now,
-        capturing their performances and behind-the-scenes moments as I
-        completed my college degree.
-    </p>
+        <h2>Marching Royal Dukes</h2>
 
-    <!-- Marching Royal Dukes Photo Carousel -->
+        <p>
+            I have been with the Marching Royal Dukes for a couple years now,
+            capturing their performances and behind-the-scenes moments as I
+            completed my college degree.
+        </p>
 
-    <div class="carousel" id="mrd-carousel">
+        <div class="carousel">
 
-        <button class="prev" onclick="changePhoto('mrd', -1)">&#10094;</button>
+            <button type="button" onclick="changePhoto('mrd', -1)">&#10094;</button>
 
-        <img
-            id="mrd-image"
-            src="chrisdrummajor.jpg"
-            alt="Marching Royal Dukes drum major."
-        >
+            <img id="mrd-image" src="chrisdrummajor.jpg"
+                 alt="Marching Royal Dukes drum major.">
 
-        <button class="next" onclick="changePhoto('mrd', 1)">&#10095;</button>
+            <button type="button" onclick="changePhoto('mrd', 1)">&#10095;</button>
 
-    </div>
+        </div>
 
 
-    <h2>Gallery</h2>
+        <h2>Gallery</h2>
 
-    <p>
-        Capturing the moments that make life special. Having people choose
-        me to share those moments are a privilege. I love showing the light
-        that people can bring to the world, and this is how I do that.
-    </p>
+        <p>
+            Capturing the moments that make life special. Having people choose
+            me to share those moments is a privilege. I love showing the light
+            that people can bring to the world, and this is how I do that.
+        </p>
 
-    <!-- Gallery Photo Carousel -->
+        <div class="carousel">
 
-    <div class="carousel" id="gallery-carousel">
+            <button type="button" onclick="changePhoto('gallery', -1)">&#10094;</button>
 
-        <button class="prev" onclick="changePhoto('gallery', -1)">&#10094;</button>
+            <img id="gallery-image" src="violin.jpg"
+                 alt="A violin next to a musician.">
 
-        <img
-            id="gallery-image"
-            src="violin.jpg"
-            alt="A violin next to a musician."
-        >
+            <button type="button" onclick="changePhoto('gallery', 1)">&#10095;</button>
 
-        <button class="next" onclick="changePhoto('gallery', 1)">&#10095;</button>
+        </div>
 
-    </div>
+    </main>
 
-
-    <!-- JavaScript for Both Carousels -->
 
     <script>
 
         const photos = {
-
             mrd: [
                 "chrisdrummajor.jpg",
                 "dukettes.jpg",
@@ -106,31 +95,25 @@
                 "cdsandvinyals.jpg",
                 "bondingwithbandmates.jpg"
             ]
-
         };
-
 
         const currentPhoto = {
             mrd: 0,
             gallery: 0
         };
 
-
         function changePhoto(section, direction) {
 
             currentPhoto[section] += direction;
 
-            // Move to the first photo after the last photo
             if (currentPhoto[section] >= photos[section].length) {
                 currentPhoto[section] = 0;
             }
 
-            // Move to the last photo before the first photo
             if (currentPhoto[section] < 0) {
                 currentPhoto[section] = photos[section].length - 1;
             }
 
-            // Display the selected photo
             document.getElementById(section + "-image").src =
                 photos[section][currentPhoto[section]];
 
@@ -140,4 +123,5 @@
 
 </body>
 </html>
+
 
