@@ -60,5 +60,61 @@
 
     <button class="next" onclick="changePhoto(1)">&#10095;</button>
 </div>
+const photos = {
+    mrd: [
+        "chrisdrummajor.jpg",
+        "duketters.jpg",
+        "jmutuba.jpg",
+        "landryburns.jpg",
+        "marching-band.jpg",
+        "marchingtrombone.jpg",
+        "nighttimegamefireworks.jpg",
+        "ropedrum.jpg",
+        "sophiamurrarydrumamjor.jpg",
+        "standingtrombone.jpg",
+        "symbolsgirl.jpg"
+    ],
+
+    gallery: [
+        "violin.jpg",
+        "talkingwithfans.jpg",
+        "taking a break.jpg",
+        "sellingmerch.jpg",
+        "playingthefiddle.jpg",
+        "playingbanjo.jpg",
+        "moremerchtable.jpg",
+        "merchtable.jpg",
+        "holdingvinyal.jpg",
+        "hatsandshirts.jpg",
+        "harmonizing.jpg",
+        "guitarplayerforbesband.jpg",
+        "forbesband.jpg",
+        "finalbowandpicture.jpg",
+        "farawaypicture.jpg",
+        "cdsandvinyals.jpg",
+        "bondingwithbandmates.jpg"
+    ]
+};
+
+const currentPhoto = {
+    mrd: 0,
+    gallery: 0
+};
+
+function changePhoto(section, direction) {
+    currentPhoto[section] += direction;
+
+    if (currentPhoto[section] >= photos[section].length) {
+        currentPhoto[section] = 0;
+    }
+
+    if (currentPhoto[section] < 0) {
+        currentPhoto[section] = photos[section].length - 1;
+    }
+
+    document.getElementById(section + "-image").src =
+        photos[section][currentPhoto[section]];
+}
+
 </body>
 </html>
