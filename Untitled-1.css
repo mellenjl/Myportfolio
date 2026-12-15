@@ -281,3 +281,20 @@ body {
     display: block;
     margin: 20px auto;
 }
+.hero-banner {
+    width: 100%;
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #f5f0e8;
+    box-sizing: border-box;
+}
+
+.hero-banner h1 {
+    display: block;
+    color: #333333;
+}
+
+.hero-banner p {
+    display: block;
+    color: #333333;
+}
