@@ -16,11 +16,9 @@
     <p>I have been with the Marching Royal Dukes for a couple years now, capturing their performances and behind-the-scenes moments as I completed my college degree.</p>
 
 <!-- Marching Royal Dukes Photo Carousel -->
-<div class="carousel">
-    <button class="prev" onclick="changePhoto(-1)">&#10094;</button>
+<div class="carousel" id="mrd-carousel">
+    <button class="prev" onclick="changePhoto('mrd', -1)">&#10094;</button>
 
-<img id="carousel-image">
-    
     <img src="chrisdrummajor.jpg" alt="Drum major focused on the football game to make the next call on stand tunes.">
     <img src="duketters.jpg" alt="James Madison University dancer posing after ending her dance.">
     <img src="jmutuba.jpg" alt="James Madison University tuba player holding tuba up while waiting for the band's turn to walk.">
@@ -33,16 +31,14 @@
     <img src="standingtrombone.jpg" alt="James Madison University trombone player standing up next to the a gate while playing a song in front of fans.">
     <img src="symbolsgirl.jpg" alt="James Madison University symbols player standing while playing one of the band's songs.">
 
-    <button class="next" onclick="changePhoto(1)">&#10095;</button>
+    <button class="next" onclick="changePhoto('mrd', 1)">&#10095;</button>
 </div>
 
     <h2>Gallery</h2>
     <p>Capturing the moments that make life special. Having people choose me to share those moments are a privilege. I love show the light that people can bring to the world, and this is how I do that. </p>
 <!--Gallery carousel -->
-<div class="carousel">
+<div class="carousel" id="gallery-carousel">
     <button class="prev" onclick="changePhoto(-1)">&#10094;</button>
-
-    <img id="carousel-image">
 
     <img src="violin.jpg" alt="A violin being help next to the players leg after finishing playing her song.">
     <img src="talkingwithfans.jpg" alt="A band member, smiling while talking with his fans during the concerts intermission.">
