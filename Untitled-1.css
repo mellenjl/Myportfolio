@@ -163,3 +163,8 @@ main {
     margin: 0 auto;
     text-align: center;
 }
+.carousel img {
+    width: 500px;
+    height: 350px;
+    object-fit: cover;
+}
