@@ -188,3 +188,37 @@ main {
     cursor: pointer;
     padding: 10px 15px;
 }
+
+
+/* PHOTO SLIDESHOW */
+
+.carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px auto;
+    width: 90%;
+}
+
+.carousel img {
+    width: 75%;
+    max-width: 750px;
+    height: 450px;
+    object-fit: contain;
+    display: block;
+}
+
+.carousel button {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.carousel button:hover {
+    background-color: #666;
+}
