@@ -1,127 +1,143 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <link rel="stylesheet" href="Untitled-1.css">
+
     <title>Projects</title>
 </head>
+
 <body>
+
     <header class="hero-banner">
-    <h1>My Photography Projects</h1>
-    <p>A collection of moments, memories, and stories that I've captured throughout my journey.</p>
+        <h1>My Photography Projects</h1>
+        <p>A collection of moments, memories, and stories that I've captured throughout my journey.</p>
+    </header>
 
-</header>
     <h2>Marching Royal Dukes</h2>
-    <p>I have been with the Marching Royal Dukes for a couple years now, capturing their performances and behind-the-scenes moments as I completed my college degree.</p>
 
-<!-- Marching Royal Dukes Photo Carousel -->
-<div class="carousel" id="mrd-carousel">
-    <button class="prev" onclick="changePhoto('mrd', -1)">&#10094;</button>
+    <p>
+        I have been with the Marching Royal Dukes for a couple years now,
+        capturing their performances and behind-the-scenes moments as I
+        completed my college degree.
+    </p>
 
-    
-    <img src="chrisdrummajor.jpg" alt="Drum major focused on the football game to make the next call on stand tunes.">
-    <img src="dukettes.jpg" alt="James Madison University dancer posing after ending her dance.">
-    <img src="jmutuba.jpg" alt="James Madison University tuba player holding tuba up while waiting for the band's turn to walk.">
-    <img src="landryburns.jpg" alt="James Madison University sympols player posing for a photo.">
-    <img src="marching-band.jpg" alt="James Madison University saxophone player pointing at the camera after running out on the field.">
-    <img src="marchingtrombone.jpg" alt="James Madison Unvierity trombone player point up his trombone to the fans.">
-    <img src="nighttimegamefireworks.jpg" alt="James Madison Univeristy Marching Royal Dukes playing the national anthem while fireworks go off in the background.">
-    <img src="ropedrum.jpg" alt="James Madison University percussion player playing a rope drum during on the band's songs.">
-    <img src="sophiamurrarydrumamjor.jpg" alt="James Madison University drum major conducting the band during a stand tune while a play is going on in the background.">
-    <img src="standingtrombone.jpg" alt="James Madison University trombone player standing up next to the a gate while playing a song in front of fans.">
-    <img src="symbolsgirl.jpg" alt="James Madison University symbols player standing while playing one of the band's songs.">
+    <!-- Marching Royal Dukes Photo Carousel -->
 
-   <button class="next" onclick="changePhoto('mrd', 1)">&#10095;</button>
-</div>
+    <div class="carousel" id="mrd-carousel">
+
+        <button class="prev" onclick="changePhoto('mrd', -1)">&#10094;</button>
+
+        <img
+            id="mrd-image"
+            src="chrisdrummajor.jpg"
+            alt="Marching Royal Dukes drum major."
+        >
+
+        <button class="next" onclick="changePhoto('mrd', 1)">&#10095;</button>
+
+    </div>
+
 
     <h2>Gallery</h2>
-    <p>Capturing the moments that make life special. Having people choose me to share those moments are a privilege. I love show the light that people can bring to the world, and this is how I do that. </p>
-<!--Gallery carousel -->
 
-<div class="carousel" id="gallery-carousel">
-    <button class="prev" onclick="changePhoto('gallery', -1)">&#10094;</button>
+    <p>
+        Capturing the moments that make life special. Having people choose
+        me to share those moments are a privilege. I love showing the light
+        that people can bring to the world, and this is how I do that.
+    </p>
 
-    <img src="violin.jpg" alt="A violin being help next to the players leg after finishing playing her song.">
-    <img src="talkingwithfans.jpg" alt="A band member, smiling while talking with his fans during the concerts intermission.">
-    <img src="takingabreak.jpg" alt="During intermission, a band member is sitting down, drinking water while taking to his bandmates.">
-    <img src="sellingmerch.jpg" alt="The band members selling merch to fans.">
-    <img src="playingthefiddle.jpg" alt="A fiddle sitting on a stand while a band member is playing the cello in the background.">
-    <img src="playingbanjo.jpg" alt="A band member playing a banjo during one of his songs.">
-    <img src="moremerchtable.jpg" alt="The merch table sitting in lights waiting for the fans to come crowd around.">
-    <img src="merchtable.jpg" alt="The band standing behind a table talking with fans while selling merch.">
-    <img src="holdingvinyal.jpg" alt="A vinyal being held by a fan waiting for the band to sign his album.">
-    <img src="hatsandshirts.jpg" alt="Hats and shirts being shown with the band behind them.">
-    <img src="harmonizing.jpg" alt="3 members of the band signing togehter.">
-    <img src="guitarplayerforbesband.jpg" alt="A guitar being held sideways while the band plays a song.">
-    <img src="forbesband.jpg" alt="The cello sitting on the stage in lights while waiting for the band to come out.">
-    <img src="finalbowandpicture.jpg" alt="The band standing in the line, hugging, while the crowd smiles behind them.">
-    <img src="farawaypicture.jpg" alt="A picture of the band from above them while they are signing a song">
-    <img src="cdsandvinyals.jpg" alt="The cds and vinyals that are for sale waiting to be picked up and taken to a new home">
-    <img src="bondingwithbandmates.jpg" alt="One of the band members standing and laughing with the other bandmates to learn more about each other.">
+    <!-- Gallery Photo Carousel -->
 
-     <button class="next" onclick="changePhoto('gallery', 1)">&#10095;</button>
-</div>
+    <div class="carousel" id="gallery-carousel">
 
-<script>
-const photos = {
-    mrd: [
-        "chrisdrummajor.jpg",
-        "dukettes.jpg",
-        "jmutuba.jpg",
-        "landryburns.jpg",
-        "marching-band.jpg",
-        "marchingtrombone.jpg",
-        "nighttimegamefireworks.jpg",
-        "ropedrum.jpg",
-        "sophiamurrarydrumamjor.jpg",
-        "standingtrombone.jpg",
-        "symbolsgirl.jpg"
-    ],
+        <button class="prev" onclick="changePhoto('gallery', -1)">&#10094;</button>
 
-    gallery: [
-        "violin.jpg",
-        "talkingwithfans.jpg",
-        "takingabreak.jpg",
-        "sellingmerch.jpg",
-        "playingthefiddle.jpg",
-        "playingbanjo.jpg",
-        "moremerchtable.jpg",
-        "merchtable.jpg",
-        "holdingvinyal.jpg",
-        "hatsandshirts.jpg",
-        "harmonizing.jpg",
-        "guitarplayerforbesband.jpg",
-        "forbesband.jpg",
-        "finalbowandpicture.jpg",
-        "farawaypicture.jpg",
-        "cdsandvinyals.jpg",
-        "bondingwithbandmates.jpg"
-    ]
-};
+        <img
+            id="gallery-image"
+            src="violin.jpg"
+            alt="A violin next to a musician."
+        >
 
-const currentPhoto = {
-    mrd: 0,
-    gallery: 0
-};
+        <button class="next" onclick="changePhoto('gallery', 1)">&#10095;</button>
 
-function changePhoto(section, direction) {
-    currentPhoto[section] += direction;
+    </div>
 
-    if (currentPhoto[section] >= photos[section].length) {
-        currentPhoto[section] = 0;
-    }
 
-    if (currentPhoto[section] < 0) {
-        currentPhoto[section] = photos[section].length - 1;
-    }
+    <!-- JavaScript for Both Carousels -->
 
-    document.getElementById(section + "-image").src =
-        photos[section][currentPhoto[section]];
-}
-</script>
+    <script>
+
+        const photos = {
+
+            mrd: [
+                "chrisdrummajor.jpg",
+                "dukettes.jpg",
+                "jmutuba.jpg",
+                "landryburns.jpg",
+                "marching-band.jpg",
+                "marchingtrombone.jpg",
+                "nighttimegamefireworks.jpg",
+                "ropedrum.jpg",
+                "sophiamurrarydrumamjor.jpg",
+                "standingtrombone.jpg",
+                "symbolsgirl.jpg"
+            ],
+
+            gallery: [
+                "violin.jpg",
+                "talkingwithfans.jpg",
+                "takingabreak.jpg",
+                "sellingmerch.jpg",
+                "playingthefiddle.jpg",
+                "playingbanjo.jpg",
+                "moremerchtable.jpg",
+                "merchtable.jpg",
+                "holdingvinyal.jpg",
+                "hatsandshirts.jpg",
+                "harmonizing.jpg",
+                "guitarplayerforbesband.jpg",
+                "forbesband.jpg",
+                "finalbowandpicture.jpg",
+                "farawaypicture.jpg",
+                "cdsandvinyals.jpg",
+                "bondingwithbandmates.jpg"
+            ]
+
+        };
+
+
+        const currentPhoto = {
+            mrd: 0,
+            gallery: 0
+        };
+
+
+        function changePhoto(section, direction) {
+
+            currentPhoto[section] += direction;
+
+            // Move to the first photo after the last photo
+            if (currentPhoto[section] >= photos[section].length) {
+                currentPhoto[section] = 0;
+            }
+
+            // Move to the last photo before the first photo
+            if (currentPhoto[section] < 0) {
+                currentPhoto[section] = photos[section].length - 1;
+            }
+
+            // Display the selected photo
+            document.getElementById(section + "-image").src =
+                photos[section][currentPhoto[section]];
+
+        }
+
+    </script>
+
 </body>
 </html>
 
-</body>
-</html>
