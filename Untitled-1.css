@@ -168,3 +168,23 @@ main {
     height: 150px;
     object-fit: cover;
 }
+
+.carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px auto;
+}
+
+.carousel img {
+    width: 70%;
+    max-width: 700px;
+    height: 450px;
+    object-fit: contain;
+}
+
+.carousel button {
+    cursor: pointer;
+    padding: 10px 15px;
+}
