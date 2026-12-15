@@ -246,3 +246,30 @@ body {
     display: block;
     margin: 20px auto;
 }
+.about-photo {
+    width: 40%;
+    max-width: 400px;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+}
+.about-photo {
+    width: 200px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+.about-photo {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+.about-photo {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
