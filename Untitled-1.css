@@ -226,3 +226,10 @@ body {
     background-color: #f5f0e8;
     color: #333333;
 }
+.welcome-photo {
+    width: 60%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    margin: 30px auto;
+}
