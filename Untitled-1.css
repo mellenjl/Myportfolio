@@ -222,3 +222,7 @@ main {
 .carousel button:hover {
     background-color: #666;
 }
+body {
+    background-color: #f5f0e8;
+    color: #333333;
+}
